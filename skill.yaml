@@ -1,0 +1,5 @@
+name: "ai_street_photography"
+title: "AI 真实感街拍"
+description: "触发词「帮我生成街拍」。生成「不像 AI」的街拍写真：原相机质感、瑕疵感、抓拍感。"
+category: "Media and creativity"
+include_in_prompt: true
